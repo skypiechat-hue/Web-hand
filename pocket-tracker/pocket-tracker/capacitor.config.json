@@ -1,0 +1,6 @@
+{
+  "appId": "com.pocket.tracker",
+  "appName": "Pocket Tracker",
+  "webDir": "www",
+  "android": { "backgroundColor": "#f3f5f3", "allowMixedContent": false }
+}
